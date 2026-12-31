@@ -1,5 +1,9 @@
 # Hugo
 
+![Hugo](hugo.png)
+
+![Hugo and his cat react to what you play](hugo-animation.gif)
+
 A felt piano for Akai MPC standalone hardware, by Sun of a Pitch.
 Soft, close and a little worn: a multisampled grand turned into a felt piano, with the small
 noises of playing (fingernails on the keys, the key bed, the key coming back up, the pedal) and a
