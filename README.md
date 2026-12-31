@@ -66,18 +66,23 @@ memory, once per process.
 
 ## Credits and licences
 
-- Code: MIT, Sun of a Pitch.
-- Samples: Splendid Grand Piano, released into the public domain by Akai Professional
-  (via sfzinstruments). Processed for Hugo.
-- Artwork: original, drawn by the scripts in `art/`. Hugo is the author's own character.
-  The wall poster is an original drawing.
+See [LICENSE](LICENSE) for the full terms.
+
+- Code: MIT License, Sun of a Pitch.
+- Hugo, his cat and the panel artwork: all rights reserved, Sun of a Pitch. They may be shared
+  unchanged as part of the plugin. Hugo is the author's own character; the wall poster is an
+  original drawing.
+- Samples: Splendid Grand Piano, released into the public domain (via sfzinstruments),
+  processed for Hugo.
 - Fonts baked into the artwork only (no font files are shipped): the title uses PhatRave, the
-  labels use Peanut by Royaltype (free for personal use). This plugin is a personal, non-commercial
-  project; check those fonts' licences before any commercial use.
+  labels use Peanut by Royaltype. Patrick Hand (OFL) is included for the drawing scripts.
 
 ## Install on the MPC
 
-1. Download `hugo-1.0.1-mpc.zip` from this repository's Releases page and unzip it.
+Easiest: install Hugo with the Open MPC Plugin Manager (https://open-mpc.github.io/).
+By hand:
+
+1. Download `Hugo-1.0.1-mpc-sdk.zip` from this repository's Releases page and unzip it.
 2. Copy the folder `Sun of a Pitch - VST - Hugo` into a folder named exactly `VST2 Plugins`
    at the top level of a USB stick or SD card.
 3. The MPC needs MPC OS 3.10.1 or later, with Preferences → Enhancements (Beta) →
