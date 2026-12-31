@@ -1,0 +1,299 @@
+{
+ "kit": {
+  "theme": "mono",
+  "accent": "ff3A2A22"
+ },
+ "knobImage": "hugo_knob.png",
+ "knobFrames": 101,
+ "qlinkGroups": "columns",
+ "style": {
+  "background": "ffF2E3D5",
+  "accent": "ffC8553D",
+  "text": "ff3A2A22",
+  "muted": "ff7A5C4C"
+ },
+ "pages": [
+  {
+   "name": "MAIN",
+   "background": "page_main.png",
+   "controls": [
+    {
+     "param": "Sound",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    {
+     "param": "Tape",
+     "widget": "knob"
+    },
+    {
+     "param": "Felt",
+     "widget": "knob"
+    },
+    {
+     "param": "Release",
+     "widget": "knob"
+    },
+    {
+     "param": "Master FX",
+     "widget": "knob"
+    },
+    {
+     "param": "Warmth",
+     "widget": "knob"
+    },
+    {
+     "param": "Nails",
+     "widget": "knob"
+    },
+    {
+     "param": "Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Volume",
+     "widget": "knob"
+    },
+    {
+     "param": "Grit",
+     "widget": "knob"
+    },
+    {
+     "param": "Keys",
+     "widget": "knob"
+    },
+    {
+     "param": "Softness",
+     "widget": "knob"
+    },
+    {
+     "param": "Animation",
+     "widget": "switch"
+    },
+    {
+     "param": "Dust",
+     "widget": "knob"
+    },
+    {
+     "param": "Pedal",
+     "widget": "knob"
+    },
+    {
+     "param": "Width",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "PIANO",
+   "background": "page_piano.png",
+   "controls": [
+    {
+     "param": "Felt",
+     "widget": "knob"
+    },
+    {
+     "param": "Velocity",
+     "widget": "knob"
+    },
+    {
+     "param": "Nails",
+     "widget": "knob"
+    },
+    {
+     "param": "Tape",
+     "widget": "knob"
+    },
+    {
+     "param": "Softness",
+     "widget": "knob"
+    },
+    {
+     "param": "Tune",
+     "widget": "knob"
+    },
+    {
+     "param": "Nail Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Warmth",
+     "widget": "knob"
+    },
+    {
+     "param": "Decay",
+     "widget": "knob"
+    },
+    {
+     "param": "Width",
+     "widget": "knob"
+    },
+    {
+     "param": "Keys",
+     "widget": "knob"
+    },
+    {
+     "param": "Grit",
+     "widget": "knob"
+    },
+    {
+     "param": "Release",
+     "widget": "knob"
+    },
+    {
+     "param": "Volume",
+     "widget": "knob"
+    },
+    {
+     "param": "Pedal",
+     "widget": "knob"
+    },
+    {
+     "param": "Dust",
+     "widget": "knob"
+    }
+   ]
+  },
+  {
+   "name": "DRIVE",
+   "background": "page_tape.png",
+   "controls": [
+    {
+     "param": "Tape Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Mix",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Tape Drive",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Drive",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Tape Age",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Tone",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Tape Hiss",
+     "widget": "knob"
+    },
+    {
+     "param": "Dist Type",
+     "widget": "switch"
+    },
+    "empty",
+    "empty"
+   ]
+  },
+  {
+   "name": "GLUE",
+   "background": "page_glue.png",
+   "controls": [
+    {
+     "param": "Glue Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Glue Atk",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Glue Thresh",
+     "widget": "knob"
+    },
+    {
+     "param": "Glue Rel",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Ratio",
+     "widget": "switch"
+    },
+    "empty",
+    "empty",
+    "empty",
+    {
+     "param": "Makeup",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    "empty"
+   ]
+  },
+  {
+   "name": "SPACE",
+   "background": "page_space.png",
+   "controls": [
+    {
+     "param": "Spring Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Delay Mix",
+     "widget": "knob"
+    },
+    {
+     "param": "Delay Time",
+     "widget": "knob"
+    },
+    "empty",
+    {
+     "param": "Spring Dec",
+     "widget": "knob"
+    },
+    {
+     "param": "Feedback",
+     "widget": "knob"
+    },
+    {
+     "param": "Delay Sync",
+     "widget": "knob",
+     "overlay": "menu"
+    },
+    "empty",
+    {
+     "param": "Spring Tone",
+     "widget": "knob"
+    },
+    {
+     "param": "Delay Tone",
+     "widget": "knob"
+    },
+    "empty",
+    "empty",
+    {
+     "param": "Drip",
+     "widget": "knob"
+    },
+    {
+     "param": "Delay Mod",
+     "widget": "knob"
+    },
+    "empty",
+    "empty"
+   ]
+  }
+ ]
+}

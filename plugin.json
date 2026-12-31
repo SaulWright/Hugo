@@ -1,0 +1,17 @@
+{
+  "name": "Hugo",
+  "manufacturer": "Sun of a Pitch",
+  "version": "1.0.1",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "S7P2",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/hugo-arm32.so",
+  "file64": "VST/hugo-arm64.so",
+  "description": "Hugo: a felt piano with tape, warmth and grit, fingernail and key noises, and a master FX chain (tape, distortion, glue comp, spring reverb, BBD delay). Animated comic panel.",
+  "author": "Sun of a Pitch",
+  "url": "",
+  "license": "Code MIT; samples public domain (Splendid Grand Piano by Akai); artwork original"
+}

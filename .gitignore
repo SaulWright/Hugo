@@ -1,0 +1,4 @@
+build/
+dist/
+art/fonts/private/
+__pycache__/
